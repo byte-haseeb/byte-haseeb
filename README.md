@@ -15,6 +15,12 @@ I lead a team of 4 on a React, Next.js, NestJS and PostgreSQL platform with 50,0
 
 Client code from EPAM and NorthBay is under NDA, so it isn't public. My [portfolio](https://abdulhaseeb-dev.netlify.app) walks through six projects with redrawn screens, and I'm happy to do a live coding session or a short test task.
 
+### Public code
+
+Small demos written from scratch (not client code), each with tests and CI:
+
+- [go-worker-pool](https://github.com/byte-haseeb/go-worker-pool): bounded worker pool in Go with retries, backoff and a clean shutdown, race-tested in CI.
+
 ### Stack
 
 TypeScript, Node.js, NestJS, React, Next.js, React Native, Go, Python<br>
