@@ -19,6 +19,8 @@ Client code from EPAM and NorthBay is under NDA, so it isn't public. My [portfol
 
 Small demos written from scratch (not client code), each with tests and CI:
 
+- [doc-extract-eval](https://github.com/byte-haseeb/doc-extract-eval): invoice extraction with plain-code arithmetic checks and a field-accuracy gate in CI (90.5% to 95.2% on a synthetic labelled set).
+- [mcp-approval-server](https://github.com/byte-haseeb/mcp-approval-server): MCP tool server in TypeScript where reads are free and every write waits for a named person to approve it, with an audit log.
 - [go-worker-pool](https://github.com/byte-haseeb/go-worker-pool): bounded worker pool in Go with retries, backoff and a clean shutdown, race-tested in CI.
 
 ### Stack
