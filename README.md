@@ -15,10 +15,11 @@ I lead a team of 4 on a React, Next.js, NestJS and PostgreSQL platform with 50,0
 
 Client code from EPAM and NorthBay is under NDA, so it isn't here. These are small demos I wrote from scratch, each with tests and CI:
 
-- [doc-extract-eval](https://github.com/byte-haseeb/doc-extract-eval): invoice extraction with plain-code arithmetic checks and a field-accuracy gate in CI (90.5% to 95.2% on a synthetic labelled set).
+- [doc-extract-eval](https://github.com/byte-haseeb/doc-extract-eval): invoice extraction with plain-code arithmetic checks and a field-accuracy gate in CI (92.9% from the extractor alone, 97.6% with the checks, on a synthetic labelled set).
 - [mcp-approval-server](https://github.com/byte-haseeb/mcp-approval-server): MCP tool server in TypeScript where reads are free and every write waits for a named person to approve it, with an audit log.
 - [rn-offline-queue](https://github.com/byte-haseeb/rn-offline-queue): offline-first request queue for React Native (saved first, sent in order, retried with backoff, idempotency keys) plus RTL helpers.
 - [go-worker-pool](https://github.com/byte-haseeb/go-worker-pool): bounded worker pool in Go with retries, backoff and a clean shutdown, race-tested in CI.
+- [feed-live](https://github.com/byte-haseeb/feed-live): live like and comment counters in Go, batched into one store write every 200ms and pushed to watchers over WebSocket.
 
 My [portfolio](https://abdulhaseeb-dev.netlify.app) walks through six client projects with redrawn screens, and I'm happy to do a live coding session or a short test task.
 
